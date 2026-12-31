@@ -2,7 +2,7 @@
 
 A story mode mod for GTA VI (VISE) by **OfficerDoofy**.
 
-Store 10 ammo packs, 10 body armor vests and 10 explosives packs in your trunk instead of 3 of each. Every number can be changed in a small settings file.
+Store 10 ammo packs, 10 body armor vests and 10 explosives packs in your trunk instead of 3 of each. Ammo packs also fill up the MG. Every number can be changed in a small settings file.
 
 ## Download
 
@@ -25,7 +25,8 @@ Please open an [issue](../../issues) or leave a comment on the mod page. For bug
 
 - Built with the VISE SDK by letilav0
 - Thanks to Vausito (Extended Trunk Outfits) and the OpenRage project. Their open work showed me where the game keeps its trunk rules
-- Idea by Toxic1722
+- Ideas by Toxic1722
+- Thanks to YorkCrescentia for the report about native ports
 
 ## Permissions
 
